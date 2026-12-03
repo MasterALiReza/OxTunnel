@@ -11,7 +11,7 @@ VPN client for Android: WireGuard, AmneziaWG, and V2Ray/Xray configs in one plac
 <details>
 <summary>More screenshots</summary>
 <br>
-<img src="screenshots/05-connect-light.png" width="190"> <img src="screenshots/06-settings-dark.png" width="190"> <img src="screenshots/07-notifications-dark.png" width="190">
+<img src="screenshots/05-connect-light.png" width="190"> <img src="screenshots/08-smart-connect-dark.png" width="190"> <img src="screenshots/09-connect-fa-dark.png" width="190"> <img src="screenshots/06-settings-dark.png" width="190"> <img src="screenshots/07-notifications-dark.png" width="190">
 </details>
 
 </div>
@@ -24,11 +24,13 @@ VPN client for Android: WireGuard, AmneziaWG, and V2Ray/Xray configs in one plac
 
 ### امکانات اصلی
 
-- **مدیریت اشتراک‌ها:** لینک سابسکریپشن را یک بار اضافه کنید تا سرورها خودکار به‌روز بمانند. حجم مصرفی، روزهای باقی‌مانده و هشدار نزدیک شدن به انقضا همیشه دم دست است. در صورت فیلتر بودن لینک ساب، می‌توانید به‌روزرسانی را از طریق خود VPN انجام دهید.
-- **اتصال هوشمند و تست پینگ:** با یک لمس سریع‌ترین سرور را پیدا کنید. اگر اتصال هوشمند روشن باشد، در صورت قطعی واقعی، اپ بدون دست‌کاری افت‌های لحظه‌ای شما را به سرور سالم بعدی منتقل می‌کند.
+- **صفحه اتصال خلوت و کاربردی:** نقشه واقعی و مینیمال مسیر اتصال، نمودار واقعی مصرف امروز و ۷ روز اخیر (بدون خروج اطلاعات از گوشی شما)، لیست سریع‌ترین و آخرین سرورها متناسب با اندازه صفحه و دکمه اتصال متقارن در پایین صفحه.
+- **اتصال هوشمند (دو حالت جداگانه گیمینگ و عادی):** در حالت گیمینگ، اگر وسط بازی اتصال بیش از ۳ ثانیه قطع شود یا پینگ ندهد، برنامه زیر ۲ ثانیه به نزدیک‌ترین و پایدارترین سرور (با اولویت وایرگارد و سرورهای ایران) متصل می‌شود که بی‌سروصدا در پس‌زمینه بررسی شده است؛ به همراه امکان فعال یا غیرفعال کردن انتقال خودکار به V2Ray و هشدار واضح تغییر IP برای ترید و صرافی.
+- **تست پینگ سریع و مدیریت سرورها:** با زدن «تست پینگ» نتیجه هر سرور به محض پاسخ همان لحظه نمایش داده می‌شود تا منتظر سرورهای خراب نمانید، همراه با کلید خاموش/روشن مستقل برای هر سرور.
+- **مدیریت اشتراک‌ها:** لینک سابسکریپشن را یک بار اضافه کنید تا سرورها خودکار به‌روز بمانند؛ با نوار خلاصه وضعیت، حجم باقی‌مانده، روزهای مانده، دکمه «به‌روزرسانی همه» و امکان همگام‌سازی از طریق خود VPN.
 - **مسیریابی و حریم خصوصی:** عبور مستقیم سایت‌های داخلی (GeoIP/GeoSite)، مسدودسازی تبلیغات و ردیاب‌ها، انتخاب برنامه‌هایی که از VPN رد شوند (Split Tunneling)، DNS رمزنگاری‌شده و حالت Kill Switch.
 - **ابزارهای عبور از فیلترینگ (در بخش پیشرفته):** TLS Fragment، UDP Noise، Mux، زنجیره WARP و اسکنر IP تمیز کلادفلر.
-- **کاربردی برای استفاده روزمره:** کاشی تنظیمات سریع (Quick Settings)، ویجت صفحه اصلی، آمار مصرف روزانه فقط روی دستگاه خودتان، آپدیت از داخل اپ، و پشتیبانی کامل از فارسی و انگلیسی در تم تیره و روشن.
+- **کاربردی برای استفاده روزمره:** کاشی تنظیمات سریع (Quick Settings)، ویجت صفحه اصلی، آپدیت از داخل اپ، و پشتیبانی کامل از فارسی و انگلیسی در تم تیره و روشن.
 
 ### دانلود و نصب
 
@@ -56,8 +58,9 @@ One clean Android client for WireGuard, AmneziaWG, VLESS, VMess, Trojan, Shadows
 
 ### What it does
 
-- **Subscriptions:** Add a subscription link once and keep servers synced automatically. Remaining data, expiry countdown, and low-data/expiry alerts stay visible. If a subscription host is blocked, you can sync it through the active VPN.
-- **Smart Connect & latency:** Test real delay across servers and pick the fastest one in a tap. With Smart Connect enabled, the app moves you to a working server if the tunnel actually drops while ignoring brief 2–3s hiccups.
+- **Executive Connect Dashboard:** Natural Earth continent route map, live 7-day logarithmic on-device usage sparkline (nothing leaves your device), resolution-responsive Fastest/Recent quick-switch list, and centered connect dock.
+- **Mode-Isolated Smart Connect (Gaming & Normal):** Gaming mode detects outages in `<3s` with WireGuard/regional priority, silent background standby quality probing (`StandbyQualityTracker`), and an optional V2Ray fallback toggle; Normal mode handles everyday cross-protocol failover with zero idle background pings, paired with IP-change warnings for IP-sensitive workflows.
+- **Subscriptions & Streaming Ping Test:** Sync subscription quotas, expiry countdowns, and health notices automatically (including VPN-routed updates), run streaming per-server `Ping Test` probing that renders results live, and toggle servers independently.
 - **Routing & privacy:** Direct routing for domestic sites (GeoIP/GeoSite), ad and tracker blocking, per-app split tunneling, encrypted DNS, and a lockdown kill switch.
 - **Censorship tools (Advanced):** TLS Fragment, UDP Noise, Mux, Cloudflare WARP chaining, and a built-in Clean Cloudflare IP scanner.
 - **Everyday basics:** Quick Settings tile, home screen widgets, on-device daily traffic stats (nothing leaves your phone), in-app updates, and full English & Persian support with dark and light themes.
