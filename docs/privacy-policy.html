@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ox Tunnel</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #131722;
+      --border: #1f2636;
+      --text: #e6ebf5;
+      --muted: #9aa5b8;
+      --accent: #00e5a0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 229, 160, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(0, 229, 160, 0.3);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    strong { color: #ffffff; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Ox Tunnel · com.oxwg.tunnel</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      Effective Date: December 6, 2026 &nbsp;|&nbsp;
+      Contact: <a href="mailto:alirezanazari998@gmail.com">alirezanazari998@gmail.com</a>
+    </div>
+
+    <p>
+      Ox Tunnel ("we", "our", or "the App") is a client-side VPN and proxy tunnel application for Android and Android TV.
+      Your privacy is fundamental to how the App is built.
+    </p>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>We do <strong>not</strong> collect, log, track, sell, or share:</p>
+    <ul>
+      <li>Your browsing history, DNS queries, IP addresses, or network traffic routed through the VPN tunnel.</li>
+      <li>Analytics, crash telemetry, advertising identifiers, or user profiles.</li>
+      <li>Your physical GPS location or list of installed applications.</li>
+    </ul>
+    <p>The App contains <strong>no advertisements</strong> and <strong>no third-party analytics SDKs</strong>.</p>
+
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>All configuration and operational data remains strictly on your device inside the App's private storage:</p>
+    <ul>
+      <li>WireGuard, AmneziaWG, and Xray tunnel configurations you import or create.</li>
+      <li>Auto-tunnel rules (such as trusted Wi-Fi SSID/BSSID names), split-tunneling selections, DNS preferences, and general settings.</li>
+      <li>Local traffic statistics and optional diagnostic logs (only when you enable Local Logging; you can export or clear them at any time).</li>
+    </ul>
+
+    <h2>3. Permissions and Why They Are Used</h2>
+    <ul>
+      <li><strong>Android <code>VpnService</code> (<code>BIND_VPN_SERVICE</code>):</strong> Used strictly as the App's core functionality to establish an encrypted device-level VPN tunnel to the remote server(s) you configure.</li>
+      <li><strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_BACKGROUND_LOCATION</code>) — Optional:</strong> Requested only if you enable Wi-Fi SSID-based Auto-Tunneling. Android requires location permission to read the connected Wi-Fi network name (SSID), including in the background while the App is closed. Location data is checked only on-device to match your Wi-Fi rules and is never stored, logged, or transmitted.</li>
+      <li><strong>Installed App List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used locally on-device solely so you can select which installed apps use or bypass the VPN in <strong>Split Tunneling</strong>. This list never leaves your device.</li>
+      <li><strong>Camera (<code>CAMERA</code>) — Optional:</strong> Used only when you scan a QR code to import a tunnel configuration or subscription link.</li>
+      <li><strong>Foreground Services, Boot &amp; Battery Optimization:</strong> Used to keep your active VPN tunnel and Auto-Tunnel rules reliable and visible via a persistent notification.</li>
+    </ul>
+
+    <h2>4. User-Configured Servers and Subscriptions</h2>
+    <p>
+      Ox Tunnel is a bring-your-own-server client application. When you connect to a VPN/proxy endpoint or sync a subscription URL,
+      your device communicates directly with the server or subscription host you configured. Those third-party endpoints are operated independently
+      and are governed by their own operators' privacy policies.
+    </p>
+
+    <h2>5. Data Sharing and Deletion</h2>
+    <p>
+      Because we do not collect or store your personal data on developer servers, there is no remote account data to delete.
+      You can delete all local configurations, usage data, and logs at any time inside the App or by clearing the App's storage / uninstalling the App.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Ox Tunnel is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with an updated effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, contact:
+      <a href="mailto:alirezanazari998@gmail.com">alirezanazari998@gmail.com</a>
+    </p>
+    <p style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem;">
+      <a href="https://github.com/MasterALiReza/OxTunnel">← Back to Ox Tunnel</a>
+    </p>
+  </main>
+</body>
+</html>
