@@ -4,7 +4,7 @@
 
 VPN client for Android: WireGuard, AmneziaWG, and V2Ray/Xray configs in one place.
 
-[**Download**](https://github.com/MasterALiReza/OxTunnel/releases/latest) · [Telegram](https://t.me/OxVpN_Net)
+[**Download**](https://github.com/MasterALiReza/OxTunnel/releases/latest) · [Telegram](https://t.me/OxVpN_Net) · [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html)
 
 <img src="screenshots/01-connect-dark.png" width="190"> <img src="screenshots/10-analytics-dark.png" width="190"> <img src="screenshots/02-servers-dark.png" width="190"> <img src="screenshots/03-subs-dark.png" width="190">
 
@@ -87,4 +87,4 @@ https://masteralireza.github.io/OxTunnel/add#<url-encoded-https-subscription-url
 
 The bridge checks that the link uses `https://`, triggers `oxtunnel://add?url=<url-encoded>`, and shows a download button for the latest release if Ox Tunnel is not installed. Ox Tunnel always asks for confirmation before saving a subscription.
 
-The source code is private. Open-source components used by Ox Tunnel are listed in [NOTICE.md](NOTICE.md).
+The source code is private. Open-source components used by Ox Tunnel are listed in [NOTICE.md](NOTICE.md). See our [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html).
