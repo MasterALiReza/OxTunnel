@@ -2,9 +2,9 @@
 
 # Ox Tunnel
 
-VPN client for Android: WireGuard, AmneziaWG, and V2Ray/Xray configs in one place.
+Fast, reliable VPN client for Android — WireGuard, AmneziaWG, and V2Ray/Xray in one app.
 
-[**Download**](https://github.com/MasterALiReza/OxTunnel/releases/latest) · [Telegram](https://t.me/OxVpN_Net) · [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html)
+[**Download Latest Release**](https://github.com/MasterALiReza/OxTunnel/releases/latest) · [Telegram](https://t.me/OxVpN_Net) · [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html)
 
 <img src="screenshots/01-connect-dark.png" width="190"> <img src="screenshots/10-analytics-dark.png" width="190"> <img src="screenshots/02-servers-dark.png" width="190"> <img src="screenshots/03-subs-dark.png" width="190">
 
@@ -16,78 +16,94 @@ VPN client for Android: WireGuard, AmneziaWG, and V2Ray/Xray configs in one plac
 
 </div>
 
+---
+
 <div dir="rtl">
 
 ## فارسی
 
-یک اپ ساده و کامل برای تمام کانفیگ‌هایتان: WireGuard، AmneziaWG، VLESS، VMess، Trojan، Shadowsocks و Hysteria2.
+یک کلاینت VPN سریع، ساده و حرفه‌ای برای اندروید با پشتیبانی از WireGuard، AmneziaWG، VLESS، VMess، Trojan، Shadowsocks و Hysteria2.
 
-### امکانات اصلی
+### امکانات کلیدی
 
-- **صفحهٔ اتصال:** نقشهٔ مسیر تا کشور سرور، زمان اتصال، پینگ و سرعت زندهٔ دانلود و آپلود. دکمهٔ اتصال پایین همهٔ صفحه‌های اصلی است و با یک لمس به سریع‌ترین سرورها یا آخرین سرورهای استفاده‌شده می‌روید.
-- **آمار مصرف:** مصرف امروز، ۷ روز و ۳۰ روز با تفکیک دانلود و آپلود، پرمصرف‌ترین سرورها و سقف مصرف روزانه. این آمار فقط روی گوشی خودتان می‌ماند.
-- **اتصال خودکار یکپارچه (Auto-Tunnel):** مدیریت خودکار اتصال برای همه سرورهای WireGuard و Xray/V2Ray روی وای‌فای و اینترنت همراه، هماهنگی کامل با اتصال هوشمند، پشتیبانی از میانبرهای صفحه اصلی و اتصال خودکار پس از روشن شدن گوشی.
-- **اتصال هوشمند با سه حالت:** در حالت گیمینگ، اگر اتصال بیش از ۳ ثانیه قطع شود، برنامه به نزدیک‌ترین سرور سالم می‌رود که از قبل بی‌صدا بررسی شده است. حالت عادی برای استفادهٔ روزمره است و باتری کمتری مصرف می‌کند. حالت ترید روی همان سرور می‌ماند تا آی‌پی شما عوض نشود.
-- **سرورها:** با لمس هر سرور انتخابش کنید؛ اگر وصل باشید، همان لحظه جابه‌جا می‌شوید. نتیجهٔ «تست پینگ» هر سرور به محض پاسخ نمایش داده می‌شود تا منتظر سرورهای خراب نمانید. جست‌وجو بر اساس نام، فیلتر پروتکل و گروه‌بندی هم دارد.
-- **اشتراک‌ها:** لینک سابسکریپشن را یک بار اضافه کنید تا سرورها خودکار به‌روز بمانند. حجم باقی‌مانده، روزهای مانده و وضعیت هر اشتراک با یک نگاه پیداست و به‌روزرسانی از طریق خود VPN هم ممکن است.
-- **مسیریابی و حریم خصوصی:** عبور مستقیم سایت‌های داخلی (GeoIP/GeoSite)، مسدودسازی تبلیغات و ردیاب‌ها، انتخاب برنامه‌هایی که از VPN رد شوند (Split Tunneling)، DNS رمزنگاری‌شده و حالت Kill Switch.
-- **ابزارهای عبور از فیلترینگ (در بخش پیشرفته):** TLS Fragment، UDP Noise، Mux، زنجیره WARP و اسکنر IP تمیز کلادفلر.
-- **کاربردی برای استفاده روزمره:** کاشی تنظیمات سریع (Quick Settings)، ویجت صفحه اصلی، آپدیت از داخل اپ، و پشتیبانی کامل از فارسی و انگلیسی در تم تیره و روشن.
+- **صفحهٔ اتصال:** نقشهٔ زندهٔ مسیر تا سرور، مدت‌زمان اتصال، پینگ و سرعت لحظه‌ای دانلود و آپلود (با مقیاس خودکار Kb/s، Mb/s و Gb/s). دکمهٔ اتصال همیشه در دسترس است و با یک لمس به سریع‌ترین یا آخرین سرورهای استفاده‌شده دسترسی دارید.
+- **آمار مصرف روی دستگاه:** گزارش مصرف امروز، ۷ روز و ۳۰ روز به تفکیک دانلود و آپلود، پرمصرف‌ترین سرورها و سقف مصرف روزانه. تمام آمار فقط روی گوشی شما ذخیره می‌شود.
+- **اتصال خودکار (Auto-Tunnel):** مدیریت خودکار اتصال برای سرورهای WireGuard و Xray/V2Ray روی وای‌فای و اینترنت همراه، هماهنگ با اتصال هوشمند، میانبرهای صفحهٔ اصلی و اجرای خودکار پس از روشن شدن گوشی.
+- **اتصال هوشمند در سه حالت:** حالت گیمینگ در صورت قطع بیش از ۳ ثانیه به نزدیک‌ترین سرور سالمِ از پیش بررسی‌شده منتقل می‌شود؛ حالت عادی برای استفادهٔ روزمره و مصرف کمتر باتری است؛ حالت ترید برای حفظ IP ثابت روی یک سرور می‌ماند.
+- **مدیریت سرورها:** انتخاب و جابه‌جایی آنی بین سرورها در حین اتصال، نمایش فوری نتایج تست پینگ، جست‌وجو، فیلتر بر اساس پروتکل و دسته‌بندی در گروه‌ها.
+- **اشتراک‌ها (Subscriptions):** افزودن یک‌بارهٔ لینک اشتراک و به‌روزرسانی خودکار سرورها، نمایش شفاف حجم و زمان باقی‌مانده در یک نگاه، مرتب‌سازی دلخواه (هماهنگ با صفحهٔ سرورها) و امکان آپدیت از طریق خود VPN.
+- **مسیریابی و حریم خصوصی:** عبور مستقیم سایت‌های داخلی (GeoIP/GeoSite)، مسدودسازی تبلیغات و ردیاب‌ها، Split Tunneling برای هر برنامه، DNS رمزنگاری‌شده و حالت Kill Switch.
+- **ابزارهای عبور از فیلترینگ (پیشرفته):** TLS Fragment، UDP Noise، Mux، زنجیرهٔ WARP و اسکنر IP تمیز کلادفلر.
+- **تجربهٔ کاربری روزمره:** کاشی تنظیمات سریع (Quick Settings)، ویجت صفحهٔ اصلی، به‌روزرسانی درون‌برنامه‌ای و پشتیبانی کامل از فارسی و انگلیسی در تم تیره و روشن.
 
 ### دانلود و نصب
 
-از صفحهٔ [Releases](https://github.com/MasterALiReza/OxTunnel/releases/latest) نسخهٔ مناسب گوشی خود را بگیرید (حداقل اندروید ۸):
+نسخهٔ مناسب دستگاه خود را از صفحهٔ [Releases](https://github.com/MasterALiReza/OxTunnel/releases/latest) دریافت کنید (حداقل اندروید ۸.۰):
 
-- `arm64`: برای تقریباً همهٔ گوشی‌های جدید.
-- `armv7`: برای گوشی‌های قدیمی‌تر ۳۲ بیتی.
-- فایل بدون پسوند: اگر مطمئن نیستید کدام را انتخاب کنید.
+- `arm64` — مناسب تقریباً تمام گوشی‌های جدید.
+- `armv7` — مناسب گوشی‌های قدیمی‌تر ۳۲ بیتی.
+- فایل بدون پسوند (Universal) — در صورت اطمینان نداشتن از معماری دستگاه.
 
-### افزودن اشتراک با یک کلیک از تلگرام
+پشتیبانی و گزارش مشکل: [تلگرام](https://t.me/OxVpN_Net) یا [Issues](https://github.com/MasterALiReza/OxTunnel/issues).
 
-تلگرام در دکمه‌های ربات و پیام‌ها فقط پیوندهای `http(s)` و `tg` را قابل کلیک می‌کند. برای ساخت دکمه «افزودن به آکس تانل» از صفحهٔ پل HTTPS زیر استفاده کنید (توکن داخل `#` فقط روی دستگاه کاربر خوانده می‌شود و به سرور ارسال نمی‌شود):
+<details>
+<summary>مستندات ارائه‌دهندگان و ربات‌های تلگرام (افزودن اشتراک با یک کلیک)</summary>
+<br>
 
-```
+تلگرام در دکمه‌های شیشه‌ای فقط لینک‌های `http(s)` و `tg` را پشتیبانی می‌کند. برای ساخت دکمهٔ «افزودن به آکس تانل» از پل HTTPS زیر استفاده کنید (آدرس داخل `#` فقط روی دستگاه کاربر خوانده می‌شود و به سرور ارسال نمی‌شود):
+
+```text
 https://masteralireza.github.io/OxTunnel/add#<url-encoded-https-subscription-url>
 ```
 
-این صفحه اپ را با پیوند `oxtunnel://add?url=<url-encoded>` باز می‌کند و اگر اپ نصب نباشد، دکمه دانلود آخرین نسخه را نشان می‌دهد. آکس تانل پیش از ذخیره همیشه پنجره تأیید را به کاربر نمایش می‌دهد.
+این صفحه اپلیکیشن را با لینک `oxtunnel://add?url=<url-encoded>` باز می‌کند و در صورت نصب نبودن اپ، دکمهٔ دانلود آخرین نسخه را نمایش می‌دهد. آکس تانل پیش از ذخیرهٔ اشتراک همیشه تأیید کاربر را می‌گیرد.
+
+</details>
 
 </div>
 
+---
+
 ## English
 
-One clean Android client for WireGuard, AmneziaWG, VLESS, VMess, Trojan, Shadowsocks, and Hysteria2.
+A fast, clean Android VPN client supporting WireGuard, AmneziaWG, VLESS, VMess, Trojan, Shadowsocks, and Hysteria2 in one app.
 
-### What it does
+### Key Features
 
-- **Connect page:** a map of the way to your server, connection time, ping, and live download and upload speed. The connect button sits at the bottom of every main page, and one tap moves you to the fastest or most recent servers.
-- **Usage stats:** today, 7 days, and 30 days, split into download and upload, with your most used servers and a daily data cap. The numbers never leave your phone.
-- **Multi-Protocol Auto-Tunnel:** Seamless rule-based automation across both WireGuard and Xray/V2Ray on Wi-Fi, cellular, and ethernet networks, coordinated with Smart Connect failover, Always-On VPN, Boot, Home Shortcuts, and complete encrypted backup/restore.
-- **Smart Connect with three modes:** Gaming moves to a healthy nearby server, checked quietly in advance, when the connection drops for more than 3 seconds. Normal is for everyday use and saves battery. Trade stays on one server so that your IP never changes.
-- **Servers:** tap a server to pick it; while connected, the app switches to it at once. Ping results show up as each server answers. Search by name, filter by protocol, and sort servers into groups.
-- **Subscriptions:** add a link once and the servers stay up to date. Data left, days left, and the state of each subscription are visible at a glance, and updates can go through the VPN itself.
-- **Routing & privacy:** Direct routing for domestic sites (GeoIP/GeoSite), ad and tracker blocking, per-app split tunneling, encrypted DNS, and a lockdown kill switch.
+- **Connect page:** Live route map to your server, connection duration, ping, and real-time download/upload speeds (auto-scaling across Kb/s, Mb/s, and Gb/s). One-tap access to the connect control, fastest servers, and recent connections.
+- **On-device usage stats:** Daily, 7-day, and 30-day usage split into download and upload, top servers, and configurable daily data caps. All data stays strictly on your device.
+- **Multi-Protocol Auto-Tunnel:** Rule-based automation across WireGuard and Xray/V2Ray on Wi-Fi, cellular, and ethernet, coordinated with Smart Connect failover, home screen shortcuts, and auto-connect on boot.
+- **Smart Connect with three modes:** Gaming switches to a pre-checked healthy nearby server if the connection drops for more than 3 seconds. Normal optimizes for everyday use and lower battery drain. Trade stays on a single server to keep your IP consistent.
+- **Server management:** Tap a server to select it; while connected, the app switches immediately. Real-time ping results appear as each server responds, with search, protocol filters, and folder grouping.
+- **Subscriptions:** Add a link once to keep servers automatically updated, with remaining data, expiry, and status visible at a glance, custom ordering (synced with the Servers tab), and optional updates over the active VPN.
+- **Routing & privacy:** Direct routing for domestic traffic (GeoIP/GeoSite), ad and tracker blocking, per-app split tunneling, encrypted DNS, and a lockdown kill switch.
 - **Censorship tools (Advanced):** TLS Fragment, UDP Noise, Mux, Cloudflare WARP chaining, and a built-in Clean Cloudflare IP scanner.
-- **Everyday basics:** Quick Settings tile, home screen widgets, on-device daily traffic stats (nothing leaves your phone), in-app updates, and full English & Persian support with dark and light themes.
+- **Everyday essentials:** Quick Settings tile, home screen widgets, in-app updates, and full English & Persian support in dark and light themes.
 
 ### Download
 
-Grab an APK from [Releases](https://github.com/MasterALiReza/OxTunnel/releases/latest) (Android 8.0 or newer):
+Download the APK for your device from [Releases](https://github.com/MasterALiReza/OxTunnel/releases/latest) (Android 8.0 or newer):
 
-- `arm64` — most modern phones.
+- `arm64` — most modern smartphones.
 - `armv7` — older 32-bit devices.
-- Universal (no arch suffix) — if you are not sure.
+- Universal (no arch suffix) — if you are unsure which architecture to choose.
 
-Questions and bug reports: [Telegram](https://t.me/OxVpN_Net) or [Issues](https://github.com/MasterALiReza/OxTunnel/issues).
+Support and bug reports: [Telegram](https://t.me/OxVpN_Net) or [Issues](https://github.com/MasterALiReza/OxTunnel/issues).
 
-### One-tap Telegram subscription bridge
+<details>
+<summary>For providers & Telegram bots (One-tap subscription bridge)</summary>
+<br>
 
 Telegram inline buttons only support `http(s)://` and `tg://` links. Providers and bots can link users directly through the privacy-preserving GitHub Pages bridge (the URL in `#` stays client-side and is never sent to GitHub):
 
-```
+```text
 https://masteralireza.github.io/OxTunnel/add#<url-encoded-https-subscription-url>
 ```
 
-The bridge checks that the link uses `https://`, triggers `oxtunnel://add?url=<url-encoded>`, and shows a download button for the latest release if Ox Tunnel is not installed. Ox Tunnel always asks for confirmation before saving a subscription.
+The bridge validates that the target uses `https://`, triggers `oxtunnel://add?url=<url-encoded>`, and displays a download button for the latest release if Ox Tunnel is not installed. Ox Tunnel always prompts for user confirmation before saving a subscription.
 
-The source code is private. Open-source components used by Ox Tunnel are listed in [NOTICE.md](NOTICE.md). See our [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html).
+</details>
+
+---
+
+<sub>Source code is private. Open-source components are credited in [NOTICE.md](NOTICE.md). See our [Privacy Policy](https://masteralireza.github.io/OxTunnel/privacy-policy.html).</sub>
